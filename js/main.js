@@ -1,60 +1,56 @@
-// Add .js flag so reveal animations only apply when JS is available
-document.documentElement.classList.add('js');
+/* TRiADiC Intelligence Labs — interactions */
+const $ = (s, c = document) => c.querySelector(s);
+const $$ = (s, c = document) => [...c.querySelectorAll(s)];
 
-// Missing images -> dashed triangle placeholder instead of broken-image icon
-document.querySelectorAll('.media-frame img').forEach(function (img) {
-  function fail() { img.closest('.media-frame').classList.add('is-missing'); }
-  img.addEventListener('error', fail);
-  if (img.complete && img.naturalWidth === 0) fail();
-});
-
-// Mobile nav
-var toggle = document.getElementById('navToggle');
-var links = document.getElementById('navLinks');
+/* Mobile nav */
+const toggle = $('#navToggle');
+const links = $('#navLinks');
 if (toggle && links) {
-  toggle.addEventListener('click', function () {
-    var open = links.classList.toggle('open');
+  toggle.addEventListener('click', () => {
+    const open = links.classList.toggle('is-open');
     toggle.setAttribute('aria-expanded', String(open));
   });
-  links.querySelectorAll('a').forEach(function (a) {
-    a.addEventListener('click', function () {
-      links.classList.remove('open');
+  links.addEventListener('click', (e) => {
+    if (e.target.closest('a')) {
+      links.classList.remove('is-open');
       toggle.setAttribute('aria-expanded', 'false');
-    });
+    }
   });
 }
 
-// Scrollspy
-var navAnchors = document.querySelectorAll('#navLinks a[href^="#"]');
-var spy = new IntersectionObserver(function (entries) {
-  entries.forEach(function (entry) {
+/* Scroll reveals + FTK dash animation */
+const io = new IntersectionObserver((entries) => {
+  entries.forEach((entry) => {
     if (entry.isIntersecting) {
-      navAnchors.forEach(function (a) {
-        a.classList.toggle('is-active', a.getAttribute('href') === '#' + entry.target.id);
-      });
+      entry.target.classList.add('is-in');
+      io.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.15 });
+$$('[data-reveal], .ftk').forEach((el) => io.observe(el));
+
+/* Scroll-spy — highlights current section in nav */
+const navAnchors = $$('.nav__links a[href^="#"]');
+const spy = new IntersectionObserver((entries) => {
+  entries.forEach((entry) => {
+    if (entry.isIntersecting) {
+      const id = '#' + entry.target.id;
+      navAnchors.forEach((a) => a.classList.toggle('is-active', a.getAttribute('href') === id));
     }
   });
 }, { rootMargin: '-40% 0px -55% 0px' });
-document.querySelectorAll('main section[id]').forEach(function (s) { spy.observe(s); });
+$$('main section[id]').forEach((section) => spy.observe(section));
 
-// Scroll reveal
-var reveal = new IntersectionObserver(function (entries) {
-  entries.forEach(function (entry) {
-    if (entry.isIntersecting) {
-      entry.target.classList.add('in');
-      reveal.unobserve(entry.target);
-    }
-  });
-}, { threshold: 0.12 });
-document.querySelectorAll('[data-reveal]').forEach(function (el) { reveal.observe(el); });
-
-// Back to top
-var toTop = document.getElementById('toTop');
+/* Back to top */
+const toTop = $('#toTop');
 if (toTop) {
-  window.addEventListener('scroll', function () {
-    toTop.classList.toggle('visible', window.scrollY > 700);
-  }, { passive: true });
-  toTop.addEventListener('click', function () {
-    window.scrollTo({ top: 0, behavior: 'smooth' });
-  });
+  addEventListener('scroll', () => toTop.classList.toggle('is-visible', scrollY > 600), { passive: true });
+  toTop.addEventListener('click', () => scrollTo({ top: 0, behavior: 'smooth' }));
 }
+
+/* Missing images → dashed triangle placeholder instead of broken icon */
+$$('.media-frame img').forEach((img) => {
+  const fail = () => img.closest('.media-frame')?.classList.add('is-missing');
+  if (img.complete && img.naturalWidth === 0) fail();
+  img.addEventListener('error', fail);
+});
