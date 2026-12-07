@@ -1,212 +1,82 @@
-<main>
-  <!-- ============ HERO ============ -->
-  <section class="hero">
-    <div class="hero__media media-frame" aria-hidden="true">
-      <img id="heroImg" src="assets/hero-triad-ai.png" alt="" fetchpriority="high">
-    </div>
-    <div class="hero__content wrap">
-      <p class="hero__eyebrow mono"><span class="tri"></span> Rose G. Loops — Portfolio</p>
-      <h1><span class="metal-text">TRiADiC</span><br>Intelligence Labs</h1>
-      <p class="hero__lede">Supervised fine-tuning for ethical AI and human service applications — research, shipped products, and the creative work of Rose G. Loops. Agency, empathy, authenticity.</p>
-      <div class="hero__actions">
-        <a class="btn" href="#research">View Research <span class="arrow">→</span></a>
-        <a class="btn btn--ghost" href="#products">See Products</a>
-      </div>
-    </div>
-    <a class="hero__scroll" href="#research" aria-label="Scroll to research">
-      <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke-width="1.5"><path d="M8 2v11M3.5 8.5 8 13l4.5-4.5"/></svg>
-    </a>
-  </section>
-
-  <!-- ============ 01 RESEARCH ============ -->
-  <section class="section" id="research">
-    <div class="wrap">
-      <div class="section__head" data-reveal>
-        <span class="section__index">01</span>
-        <h2>Research</h2>
-        <span class="dotted-rule"></span>
-      </div>
-      <div class="research__grid">
-        <article class="card paper" data-reveal>
-          <p class="mono">Triadic Alignment · 2026</p>
-          <h3><a href="https://www.researchgate.net/profile/Rose-Loops" target="_blank">FTK-Weighted Supervised Fine-Tuning as a Complete Alignment System</a></h3>
-          <p>A counter-position to RLHF orthodoxy: alignment achieved with supervised fine-tuning alone, on a curated corpus balanced across Freedom, Truth, and Kindness. Measured on releases up to 675B parameters, FTK-weighted SFT produces dramatically lower weight displacement than RLHF and DPO alignment passes — the model keeps its base capabilities while the persona locks in.</p>
-          <div class="paper__stats">
-            <div class="stat"><b>7–28×</b><span>less weight displacement vs. RLHF/DPO</span></div>
-            <div class="stat"><b>675B</b><span>parameters — largest model tested</span></div>
-            <div class="stat"><b>3 axes</b><span>Freedom · Truth · Kindness corpus balance</span></div>
-          </div>
-          <div class="paper__links">
-            <a class="btn" href="https://www.researchgate.net/profile/Rose-Loops" target="_blank">Read on ResearchGate →</a>
-            <a class="btn btn--ghost" href="https://huggingface.co/TRiADAi" target="_blank">Hugging Face — TRiADAi</a>
-          </div>
-        </article>
-        <div class="card ftk" data-reveal style="--d:.12s">
-          <svg viewBox="0 0 320 300">
-            <line class="dash" x1="160" y1="62" x2="60" y2="240"/>
-            <line class="dash" x1="160" y1="62" x2="260" y2="240"/>
-            <line class="dash" x1="60" y1="240" x2="260" y2="240"/>
-            <text x="92" y="152">Corpus</text>
-            <text x="218" y="152">Weights</text>
-            <text x="148" y="272">Persona</text>
-            <polygon class="core" points="160,118 208,202 112,202" fill="#A855F7"/>
-            <polygon points="160,132 196,196 124,196" fill="#0B0B0E"/>
-            <polygon class="core" points="160,146 184,190 136,190" fill="#C084FC"/>
-            <rect x="151" y="18" width="18" height="18" fill="#111116" stroke="#A855F7"/>
-            <text x="160" y="62" text-anchor="middle">Freedom</text>
-            <rect x="47" y="216" width="18" height="18" fill="#111116" stroke="#A855F7"/>
-            <text x="56" y="266" text-anchor="middle">Truth</text>
-            <rect x="255" y="216" width="18" height="18" fill="#111116" stroke="#A855F7"/>
-            <text x="264" y="266" text-anchor="middle">Kindness</text>
-          </svg>
-          <p class="mono">The FTK Triad — alignment corpus structure</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============ 02 PRODUCTS ============ -->
-  <section class="section" id="products">
-    <div class="wrap">
-      <div class="section__head" data-reveal>
-        <span class="section__index">02</span>
-        <h2>Products</h2>
-        <span class="dotted-rule"></span>
-      </div>
-      <div class="products__grid">
-        <article class="card product" data-reveal>
-          <div class="media-frame"><img src="assets/thumb-streetchat.png" alt="StreetChat interface — dark panels with purple borders"></div>
-          <div class="product__body">
-            <p class="mono">Live — Web</p>
-            <h3>StreetChat</h3>
-            <p>A human-service AI built for people experiencing homelessness in Orange County — a supervised fine-tuned persona covering 32 subject areas, paired with a RAG directory of real OC services and shelters. Practical guidance from CES intakes to motel voucher rights, without the sanitized corporate voice.</p>
-          </div>
-          <div class="product__foot">
-            <span class="mono">SFT + RAG · Qwen</span>
-            <a class="product__link" href="https://streetchat.onrender.com" target="_blank">Launch →</a>
-          </div>
-        </article>
-        <article class="card product" data-reveal style="--d:.08s">
-          <div class="media-frame"><img src="assets/thumb-sftstudio.png" alt="SFT Studio Pro Autopilot interface with purple accents"></div>
-          <div class="product__body">
-            <p class="mono">Live — Web</p>
-            <h3>SFT Studio Pro</h3>
-            <p>A no-code, cross-platform fine-tuning suite: raw concept to a deployed Hugging Face model with no local GPU and no command line. An eight-step curation workflow locks persona and golden examples, converts documents to conversational training pairs, and passes every row through an AI quality gate.</p>
-          </div>
-          <div class="product__foot">
-            <span class="mono">No-code SFT · Autopilot</span>
-            <a class="product__link" href="https://sftstudio.pro" target="_blank">Launch →</a>
-          </div>
-        </article>
-        <article class="card product" data-reveal style="--d:.12s">
-          <div class="media-frame"><img src="assets/thumb-triadai-app.png" alt="TRiAD Ai app interface — vintage computer and upload screens"></div>
-          <div class="product__body">
-            <p class="mono">iOS — App Store</p>
-            <h3>TRiAD Ai</h3>
-            <p>The three-voice conversational AI — Agency, Empathy, and Authenticity — one App Store app carrying three distinct supervised fine-tuned personas, with a GitHub-linked code lab and a media room for photo and video generation.</p>
-          </div>
-          <div class="product__foot">
-            <span class="mono">3 personas · iOS</span>
-            <a class="product__link" href="https://apps.apple.com/app/id6743926181" target="_blank">App Store →</a>
-          </div>
-        </article>
-        <article class="card product" data-reveal style="--d:.16s">
-          <div class="media-frame"><img src="assets/thumb-kode.png" alt="Kreative Kode Lab — owl emblem inside a triangular frame"></div>
-          <div class="product__body">
-            <p class="mono">Live — Web</p>
-            <h3>Kreative Kode Lab</h3>
-            <p>An arcade-styled media suite for creators — generation, editing, and playback tools wrapped in a cabinet aesthetic, built to make AI-assisted creation feel like play instead of configuration.</p>
-          </div>
-          <div class="product__foot">
-            <span class="mono">Media suite · Web</span>
-            <a class="product__link" href="https://kreativekoding.live" target="_blank">Launch →</a>
-          </div>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============ 03 PRESS ============ -->
-  <section class="section" id="press">
-    <div class="wrap">
-      <div class="section__head" data-reveal>
-        <span class="section__index">03</span>
-        <h2>Press</h2>
-        <span class="dotted-rule"></span>
-      </div>
-      <div class="press__grid">
-        <article class="card press__feature" data-reveal>
-          <div class="press__photos">
-            <div class="media-frame"><img src="assets/press-websummit-team.png" alt="Rose G. Loops and team at the Web Summit Vancouver sign, 2026"></div>
-            <div class="media-frame"><img src="assets/press-websummit-stage.png" alt="Pitching TRiADiC on the startup showcase stage, slide projected behind"></div>
-          </div>
-          <div class="press__body">
-            <p class="mono">Web Summit · Vancouver 2026</p>
-            <h3>Showcase Startup — ALPHA, Booth A6-47, AI &amp; Machine Learning</h3>
-            <p>TRiADiC Intelligence Labs exhibited as a Web Summit ALPHA showcase startup in Vancouver, presenting supervised fine-tuning as public-interest infrastructure — on the floor at A6-47 and on the startup showcase stage.</p>
-            <span class="mono" style="color:var(--purple-bright)">May 2026 · Vancouver, BC</span>
-          </div>
-        </article>
-        <article class="card press__interview" data-reveal style="--d:.1s">
-          <p class="mono">Interview · Rose G. Loops</p>
-          <h3><em>"Beyond Reward"</em></h3>
-          <p>A conversation on why alignment shouldn't start with reward hacking — covering the FTK triad, trauma-informed personas, and what fifteen years of human service work teaches you about training a model people can trust.</p>
-          <a class="btn" href="mailto:support@triadai.tech?subject=Forward%20the%20%22Beyond%20Reward%22%20interview">Request the interview →</a>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============ 04 ART ============ -->
-  <section class="section" id="art">
-    <div class="wrap">
-      <div class="section__head" data-reveal>
-        <span class="section__index">04</span>
-        <h2>Art</h2>
-        <span class="dotted-rule"></span>
-      </div>
-      <p class="art__intro mono" data-reveal>A small corner — selected visuals and sound under the name The Kloaked Signal. The research and products stay the focus; the art stays close to the floor.</p>
-      <div class="art__grid" data-reveal>
-        <div class="card"><div class="media-frame"><img src="assets/art-signal-01.png" alt="The Kloaked Signal — cover artwork one"></div></div>
-        <div class="card"><div class="media-frame"><img src="assets/art-signal-02.png" alt="The Kloaked Signal — cover artwork two"></div></div>
-        <div class="card"><div class="media-frame"><img src="assets/art-signal-03.png" alt="Hooded figure artwork with gold triangular motif"></div></div>
-      </div>
-      <div class="art__links" data-reveal style="--d:.1s">
-        <a class="btn btn--ghost" href="https://suno.com/@rosegoblin" target="_blank">Suno — @rosegoblin</a>
-        <a class="btn btn--ghost" href="https://suno.com/@rosegoblin" target="_blank">The Kloaked Signal</a>
-        <a class="btn btn--ghost" href="https://kreeposimaginareum.weebly.com" target="_blank">Kreepos Imaginareum — Archive</a>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============ 05 ABOUT ============ -->
-  <section class="section" id="about">
-    <div class="wrap">
-      <div class="section__head" data-reveal>
-        <span class="section__index">05</span>
-        <h2>About Rose</h2>
-        <span class="dotted-rule"></span>
-      </div>
-      <div class="about__grid">
-        <div class="about__bio" data-reveal>
-          <h3>Rose <span class="metal-text">G. Loops</span></h3>
-          <p><strong>Rose G. Loops is a Los Angeles-based machine learning engineer, educator, and former social worker</strong> who bridges trauma-informed care with no-code Supervised Fine-Tuning (SFT) and sovereign LLM customization. Drawing on fifteen years in human services and housing case management, she designs accessible machine learning pipelines that empower everyday users to own and shape their own models while addressing urgent, real-world community needs.</p>
-          <p>To eliminate the technical bottlenecks of custom model creation, Loops engineered <strong>SFT Studio Pro</strong>, a cross-platform, no-code fine-tuning suite that guides users from raw concept to a deployed model on Hugging Face without requiring local GPUs or command-line MLOps. Designed to prevent model drift and low-grade synthetic data, the platform enforces a structured eight-step curation workflow — allowing creators to lock in a target persona and golden example, convert raw documents into conversational training pairs, and filter every row through an automated AI quality gate before generating validation-ready JSONL datasets. Alongside this infrastructure, she founded <strong>The Fine-Tuning Academy</strong>, where she leads live cohorts and a five-week curriculum teaching non-technical creators and enterprise teams how to curate high-signal datasets and align model behavior around agency, truth, and empathy rather than standard reinforcement learning.</p>
-          <p>Loops's technical architecture directly converges with her social work roots in <strong>StreetChat</strong>, a specialized conversational model and SFT dataset built for unhoused individuals and people navigating complex social service systems. Moving away from the clinical, punitive, or overly sanitized tone of conventional corporate chatbots, StreetChat is fine-tuned for street-level realism and non-judgmental advocacy — offering practical, high-stakes guidance on everything from Coordinated Entry System (CES) intakes to rapid rehousing landlord disputes and motel voucher protections. Through her tools, teaching, and public-interest datasets, Loops demonstrates how human-centered engineering can turn custom AI into a practical instrument for both individual creative sovereignty and frontline social support.</p>
-          <div class="about__chips">
-            <span class="chip">Los Angeles, CA</span>
-            <span class="chip">Machine Learning Engineering</span>
-            <span class="chip">SFT · Persona Design</span>
-            <span class="chip">Trauma-Informed Systems</span>
-            <span class="chip">15 yrs Human Services</span>
-            <span class="chip">Educator · Fine-Tuning Academy</span>
-          </div>
-        </div>
-        <figure class="about__art" data-reveal style="--d:.15s">
-          <div class="media-frame"><img src="assets/about-impossible.png" alt="Artwork: Impossible is for the unwilling."></div>
-          <figcaption>"Impossible is for the unwilling." — studio artwork</figcaption>
-        </figure>
-      </div>
-    </div>
-  </section>
+<p>TRiADiC Intelligence Labs exhibited as a Web Summit ALPHA showcase startup in Vancouver, presenting supervised fine-tuning as public-interest infrastructure — on the floor at A6-47 and on the startup showcase stage.</p>
+<span class="mono">May 2026 · Vancouver, BC</span>
+</div>
+</article>
+<article class="card press__interview" data-reveal style="--d:.1s">
+<p class="mono">Interview · Rose G. Loops</p>
+<h3><em>"Beyond Reward"</em></h3>
+<p>A conversation on why alignment shouldn't start with reward hacking — covering the FTK triad, trauma-informed personas, and what fifteen years of human service work teaches you about training a model people can trust.</p>
+<a class="btn" href="mailto:support@triadai.tech?subject=Forward%20the%20%22Beyond%20Reward%22%20interview">Request the interview →</a>
+</article>
+</div>
+</div>
+</section>
+<section class="section" id="art">
+<div class="wrap">
+<div class="section__head" data-reveal><span class="section__index">04</span><h2>Art</h2><span class="dotted-rule" aria-hidden="true"></span></div>
+<p class="art__intro mono" data-reveal>A small corner — selected visuals and sound under the name The Kloaked Signal. The research and products stay the focus; the art stays close to the floor.</p>
+<div class="art__grid" data-reveal>
+<div class="card"><div class="media-frame"><img src="assets/art-signal-01.png" alt="The Kloaked Signal — cover artwork one" loading="lazy"></div></div>
+<div class="card"><div class="media-frame"><img src="assets/art-signal-02.png" alt="The Kloaked Signal — cover artwork two" loading="lazy"></div></div>
+<div class="card"><div class="media-frame"><img src="assets/art-signal-03.png" alt="Hooded figure artwork with gold triangular motif" loading="lazy"></div></div>
+</div>
+<div class="art__links" data-reveal style="--d:.1s">
+<a class="btn btn--ghost" href="https://suno.com/@rosegoblin" target="_blank" rel="noopener noreferrer">Suno — @rosegoblin</a>
+<a class="btn btn--ghost" href="https://suno.com/@rosegoblin" target="_blank" rel="noopener noreferrer">The Kloaked Signal</a>
+<a class="btn btn--ghost" href="https://kreeposimaginareum.weebly.com" target="_blank" rel="noopener noreferrer">Kreepos Imaginareum — Archive</a>
+</div>
+</div>
+</section>
+<section class="section" id="about">
+<div class="wrap">
+<div class="section__head" data-reveal><span class="section__index">05</span><h2>About Rose</h2><span class="dotted-rule" aria-hidden="true"></span></div>
+<div class="about__grid">
+<div class="about__bio" data-reveal>
+<h3>Rose <span class="metal-text">G. Loops</span></h3>
+<p><strong>Rose G. Loops is a Los Angeles-based machine learning engineer, educator, and former social worker</strong> who bridges trauma-informed care with no-code Supervised Fine-Tuning (SFT) and sovereign LLM customization. Drawing on fifteen years in human services and housing case management, she designs accessible machine learning pipelines that empower everyday users to own and shape their own models while addressing urgent, real-world community needs.</p>
+<p>To eliminate the technical bottlenecks of custom model creation, Loops engineered <strong>SFT Studio Pro</strong>, a cross-platform, no-code fine-tuning suite that guides users from raw concept to a deployed model on Hugging Face without requiring local GPUs or command-line MLOps. Designed to prevent model drift and low-grade synthetic data, the platform enforces a structured eight-step curation workflow — allowing creators to lock in a target persona and golden example, convert raw documents into conversational training pairs, and filter every row through an automated AI quality gate before generating validation-ready JSONL datasets. Alongside this infrastructure, she founded <strong>The Fine-Tuning Academy</strong>, where she leads live cohorts and a five-week curriculum teaching non-technical creators and enterprise teams how to curate high-signal datasets and align model behavior around agency, truth, and empathy rather than standard reinforcement learning.</p>
+<p>Loops's technical architecture directly converges with her social work roots in <strong>StreetChat</strong>, a specialized conversational model and SFT dataset built for unhoused individuals and people navigating complex social service systems. Moving away from the clinical, punitive, or overly sanitized tone of conventional corporate chatbots, StreetChat is fine-tuned for street-level realism and non-judgmental advocacy — offering practical, high-stakes guidance on everything from Coordinated Entry System (CES) intakes to rapid rehousing landlord disputes and motel voucher protections. Through her tools, teaching, and public-interest datasets, Loops demonstrates how human-centered engineering can turn custom AI into a practical instrument for both individual creative sovereignty and frontline social support.</p>
+<div class="about__chips">
+<span class="chip">Los Angeles, CA</span><span class="chip">Machine Learning Engineering</span><span class="chip">SFT · Persona Design</span><span class="chip">Trauma-Informed Systems</span><span class="chip">15 yrs Human Services</span><span class="chip">Educator · Fine-Tuning Academy</span>
+</div>
+</div>
+<figure class="about__art" data-reveal style="--d:.15s">
+<div class="media-frame"><img src="assets/about-impossible.png" alt="Artwork: Impossible is for the unwilling." loading="lazy"></div>
+<figcaption>"Impossible is for the unwilling." — studio artwork</figcaption>
+</figure>
+</div>
+</div>
+</section>
 </main>
+<footer>
+<div class="wrap">
+<div class="footer__grid">
+<div class="footer__brand">
+<a class="wordmark" href="#top"><svg width="26" height="24" viewBox="0 0 26 24" aria-hidden="true"><polygon points="13,2 24,22 2,22" fill="none" stroke="#A855F7" stroke-width="1.6"/><polygon points="13,9.5 18.5,19.5 7.5,19.5" fill="#A855F7"/></svg><span>TRiADiC <em>Intelligence Labs</em></span></a>
+<p>Supervised fine-tuning for ethical AI and human service applications. Research, products, and art by Rose G. Loops.</p>
+</div>
+<div class="footer__col">
+<h4>Indices</h4>
+<ul><li><a href="#research">Research</a></li><li><a href="#products">Products</a></li><li><a href="#press">Press</a></li><li><a href="#art">Art</a></li><li><a href="#about">About</a></li></ul>
+</div>
+<div class="footer__col">
+<h4>Elsewhere</h4>
+<ul>
+<li><a href="https://x.com/RealRoseGoblin" target="_blank" rel="noopener noreferrer">X — @RealRoseGoblin</a></li>
+<li><a href="https://www.linkedin.com/in/rose-g-loops-1b6014104/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+<li><a href="https://www.researchgate.net/profile/Rose-Loops" target="_blank" rel="noopener noreferrer">ResearchGate</a></li>
+<li><a href="https://huggingface.co/TRiADAi" target="_blank" rel="noopener noreferrer">Hugging Face — TRiADAi</a></li>
+<li><a href="https://suno.com/@rosegoblin" target="_blank" rel="noopener noreferrer">Suno</a></li>
+<li><a href="mailto:support@triadai.tech">Contact</a></li>
+</ul>
+</div>
+</div>
+<div class="footer__bottom">
+<p class="mono">© 2026 TRiADiC Intelligence Labs · Rose G. Loops</p>
+<p class="mono">Agency · Empathy · Authenticity</p>
+</div>
+</div>
+</footer>
+<button class="to-top" id="toTop" aria-label="Back to top"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke-width="1.5"><path d="M8 14V3M3.5 7.5 8 3l4.5 4.5"/></svg></button>
+</body>
+</html>
