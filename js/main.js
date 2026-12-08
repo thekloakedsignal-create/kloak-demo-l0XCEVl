@@ -29,7 +29,7 @@ const io = new IntersectionObserver((entries) => {
 }, { threshold: 0.15 });
 $$('[data-reveal], .ftk').forEach((el) => io.observe(el));
 
-/* Scroll-spy — highlights current section in nav */
+/* Scroll-spy */
 const navAnchors = $$('.nav__links a[href^="#"]');
 const spy = new IntersectionObserver((entries) => {
   entries.forEach((entry) => {
@@ -48,9 +48,9 @@ if (toTop) {
   toTop.addEventListener('click', () => scrollTo({ top: 0, behavior: 'smooth' }));
 }
 
-/* Missing images → dashed triangle placeholder instead of broken icon */
+/* Missing images → hide the frame entirely (no placeholder, no broken icon) */
 $$('.media-frame img').forEach((img) => {
-  const fail = () => img.closest('.media-frame')?.classList.add('is-missing');
+  const fail = () => img.closest('.media-frame')?.classList.add('is-hidden');
   if (img.complete && img.naturalWidth === 0) fail();
   img.addEventListener('error', fail);
 });
