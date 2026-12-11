@@ -1,2 +1,1 @@
--        <a class="btn" href="#research">View Research ↓</a>
--  <a class="hero__scroll" href="#research" aria-label="Scroll to research">...</a>
+- .research__grid, .paper, .paper h3, .paper__stats, .stat, .paper__links, .ftk ... (all rules)
