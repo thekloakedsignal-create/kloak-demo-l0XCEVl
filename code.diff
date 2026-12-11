@@ -1,1 +1,2 @@
--      <a href="#research">Research</a>
+-        <a class="btn" href="#research">View Research ↓</a>
+-  <a class="hero__scroll" href="#research" aria-label="Scroll to research">...</a>
